@@ -1,8 +1,10 @@
 {
-  "notified": [],
+  "notified": [
+    "598c1d294a8ad091"
+  ],
   "open_projects": [],
   "login_error": false,
-  "last_snapshot": "9fd4af51adf183ef",
+  "last_snapshot": "0ec0cf9e28e756ee",
   "tg_offset": 311374834,
   "geen_aanbod": false
 }
